@@ -1,0 +1,9 @@
+.env
+.env.*
+.dev.vars
+node_modules/
+.wrangler/
+.DS_Store
+# backups and reports contain patient data: never commit them
+vedika-backup-*.json
+report*.csv
