@@ -1,4 +1,4 @@
-<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Vedika Billing</title>
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Billing</title>
 <style>
 body{margin:0;font:14px system-ui;background:#f4f7fb;color:#1c2736;display:flex}nav{width:190px;background:#173f7a;min-height:100vh}nav a{display:block;color:#fff;padding:11px 16px;text-decoration:none}nav a:hover{background:#5a8f35}main{flex:1;padding:20px;min-width:0}
 h1,h2,h3{color:#173f7a}table{width:100%;border-collapse:collapse;background:#fff}td,th{border:1px solid #dde3ec;padding:7px;text-align:left}.scroll{overflow-x:auto}
@@ -8,4 +8,8 @@ dialog{width:min(640px,94vw);border:0;border-radius:8px;box-shadow:0 5px 40px #0
 @media(max-width:700px){body{display:block}nav{width:auto;min-height:0;display:flex;overflow-x:auto;white-space:nowrap}}
 @media screen and (min-width:701px){body{display:block}nav{position:fixed;top:0;bottom:0;left:0;min-height:0;overflow-y:auto}main{margin-left:190px}}
 @media print{nav,.noprint{display:none}body{background:#fff;display:block}}
-</style><nav></nav><main></main><dialog></dialog><script src=app.js></script>
+</style><nav></nav><main></main><dialog></dialog><link rel=stylesheet href=invoice.css>
+<script src=https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js></script>
+<script src=https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js></script>
+<script src=https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js></script>
+<script src=invoice.js></script><script src=app.js></script>
